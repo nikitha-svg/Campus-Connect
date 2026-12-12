@@ -1,0 +1,25 @@
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+
+# Local databases and backups
+*.sql
+*.sqlite3
+*.db
+
+# Editor and OS
+.vscode/
+.DS_Store
+Thumbs.db

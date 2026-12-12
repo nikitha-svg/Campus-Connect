@@ -1,0 +1,37 @@
+*{box-sizing:border-box}html,body,#root{margin:0;height:100%;overflow:hidden}
+body{font-family:'Bricolage Grotesque',system-ui,sans-serif;color:#f7f3ff;background:#3b3566}
+button{font:inherit;font-weight:600;border:0;border-radius:99px;padding:.6rem 1.1rem;background:#f7f3ff;color:#1b2147;cursor:pointer}
+button:focus-visible{outline:3px solid #ffd36e}
+.intro{position:fixed;left:6vw;bottom:8vh;text-shadow:0 2px 16px #1b2147}
+h1{font-size:clamp(2.8rem,8vw,7rem);font-weight:800;letter-spacing:-.04em;margin:0}
+.intro p{font-size:1.4rem}.intro button{background:#ffd36e;font-size:1.1rem;margin-right:1rem}.intro small{display:block;margin-top:1rem}
+nav{position:fixed;top:1rem;left:1rem;display:flex;gap:.5rem;flex-wrap:wrap;z-index:10}nav [aria-pressed=true]{background:#ffd36e}
+aside{position:fixed;right:1rem;bottom:1rem;width:min(340px,calc(100% - 2rem));padding:1.4rem;border-radius:24px;background:#1b2147dd;backdrop-filter:blur(12px);z-index:10}
+ul{list-style:none;padding:0}li{display:flex;justify-content:space-between;padding:.4rem 0}
+.tag{white-space:nowrap;font-size:.8rem}.tag.hot{background:#ffd36e;transform:scale(1.15)}
+.loader{position:fixed;inset:0;display:flex;gap:10px;align-items:center;justify-content:center;background:#1b2147;z-index:20}
+.loader i{width:16px;height:40px;background:#ffd36e;animation:up .8s infinite alternate}.loader i:nth-child(2){animation-delay:.2s}.loader i:nth-child(3){animation-delay:.4s}
+@keyframes up{to{height:80px}}
+.flat{display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding:5rem 1rem}
+aside{top:4.5rem;width:min(430px,calc(100% - 2rem));overflow:auto;animation:in .45s ease}
+@keyframes in{from{opacity:0;transform:translateX(40px)}}
+input,select,textarea{font:inherit;width:100%;margin:.25rem 0;padding:.55rem;border-radius:10px;border:0}
+details,section,form{margin:1rem 0}summary{cursor:pointer;font-weight:600}
+.row{display:flex;gap:.5rem;align-items:center;justify-content:space-between;margin:.6rem 0}.row span{flex:1}
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.5rem;font-size:.8rem}.stats b{display:block;font-size:1.8rem;color:#ffd36e}
+.bar{display:block;height:8px;border-radius:8px;background:#8fd3c1;transition:width .6s}
+
+/* emerald, cream and gold glass */
+body{background:#2f5a4c;color:#fbf5e6}
+button{background:#fbf5e6;color:#123b2e}
+.intro button,.login .go{background:#e3bd68}
+.intro{text-shadow:0 2px 16px #0d2b20}
+aside{background:linear-gradient(160deg,#17503ccc,#0e2f24d9);border:1px solid #e3bd6866;backdrop-filter:blur(18px) saturate(140%);box-shadow:0 30px 80px #0006}
+h2,h3{font-weight:800;color:#f3dca6}
+input,select,textarea{background:#fbf5e6;color:#123b2e;border:2px solid transparent;transition:border-color .25s,box-shadow .25s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:#e3bd68;box-shadow:0 0 0 4px #e3bd6840}
+.login label{display:block;margin:.8rem 0}.pw{display:flex;gap:.4rem;align-items:center}
+.login .check input{width:auto;accent-color:#e3bd68}.login .go{width:100%}
+.loader{background:#0e2f24}
+@media(max-width:700px){aside{top:32%;left:.5rem;right:.5rem;bottom:.5rem;width:auto}}
+@media(prefers-reduced-motion:reduce){aside{animation:none}}
